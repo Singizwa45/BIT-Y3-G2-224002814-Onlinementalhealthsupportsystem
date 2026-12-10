@@ -66,9 +66,9 @@ The seed file uses the same local-only sample password for all demo accounts:
 | Role | Email |
 |---|---|
 | Administrator | `admin@mindwell.local` |
-| Counsellor — Eminent Sindikubwabo | `alex@mindwell.local` |
-| Counsellor — Nabintu fortune | `jamie@mindwell.local` |
-| Counsellor — Agatesi Aimeline | `taylor@mindwell.local` |
+| Counsellor — Eminent Sindikubwabo | `eminent@mindwell.local` |
+| Counsellor — Nabintu fortune | `nabintu@mindwell.local` |
+| Counsellor — Agatesi Aimeline | `aimeline@mindwell.local` |
 | Client | `sam@mindwell.local` |
 
 The sample password for these accounts is `@na12di34ne`. Each counsellor account is linked to that counsellor's profile, so the **Bookings** page only shows their assigned sessions. Change demo passwords and credentials before deployment; these accounts are for local classroom use only.
@@ -91,6 +91,6 @@ The sample password for these accounts is `@na12di34ne`. Each counsellor account
 
 ## Test evidence and demo
 
-All PHP files pass `php -l`. The schema and seed were imported into local XAMPP, and browser checks covered role dashboards, counsellor booking review, confirmation/denial with a required reason, client visibility of the denial reason, private-note visibility, JSON search, and admin user/booking access. Follow [test-plan.md](test-plan.md) for manual happy/failure-path checks and capture screenshots for your submission. A short walkthrough script is in [demo-guide.md](demo-guide.md).
+All PHP files pass `php -l`. The schema and seed were imported into local XAMPP, and browser checks covered role dashboards, counsellor booking review, confirmation/denial with a required reason, client visibility of the denial reason, private-note visibility, JSON search, and admin user/booking access. Follow [test-plan.md](test-plan.md) for manual happy/failure-path . A short walkthrough script is in [demo-guide.md](demo-guide.md).
 ## Demo Video
    https://drive.google.com/file/d/1esQbwW9B_b9VRdHCqF7QBKXtYlRPEfds/view?usp=sharing
